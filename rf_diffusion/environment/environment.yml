@@ -39,7 +39,7 @@ dependencies:
   - conda-package-handling=2.0.2
   - conda-package-streaming=0.7.0
   - contourpy=1.0.5
-  - cryptography
+  - cryptography>=42
   - cuda=11.7.1
   - cuda-cccl=11.7.91
   - cuda-command-line-tools=11.7.1
@@ -208,7 +208,7 @@ dependencies:
   - pycparser=2.21
   - pyg=2.2.0
   - pygments=2.11.2
-  - pyopenssl
+  - pyopenssl>=24
   - pyparsing=3.0.9
   - pyqt=5.15.7
   - pyrosetta=2023.09+release.4388618
@@ -230,7 +230,7 @@ dependencies:
   - qt-webengine
   - qtwebkit=5.212
   - readline=8.2
-  - requests
+  - requests>=2.32
   - ruamel.yaml=0.17.21
   - ruamel.yaml.clib=0.2.6
   - scikit-learn=1.2.1
@@ -257,7 +257,7 @@ dependencies:
   - typing-extensions=4.4.0
   - typing_extensions=4.4.0
   - tzdata=2022g
-  - urllib3
+  - urllib3>=1.26.19
   - wcwidth=0.2.5
   - webencodings=0.5.1
   - websocket-client=0.58.0
