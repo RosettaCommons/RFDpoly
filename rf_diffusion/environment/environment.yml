@@ -39,7 +39,7 @@ dependencies:
   - conda-package-handling=2.0.2
   - conda-package-streaming=0.7.0
   - contourpy=1.0.5
-  - cryptography>=42
+  - cryptography
   - cuda=11.7.1
   - cuda-cccl=11.7.91
   - cuda-command-line-tools=11.7.1

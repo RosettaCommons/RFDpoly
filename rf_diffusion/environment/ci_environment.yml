@@ -45,7 +45,7 @@ dependencies:
   - conda-package-handling=2.0.2
   - conda-package-streaming=0.7.0
   - contourpy=1.0.5
-  - cryptography>=42
+  - cryptography
   - cycler=0.11.0
   - dbus=1.13.18
   - debugpy=1.5.1
