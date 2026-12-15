@@ -7,7 +7,7 @@ channels:
   - bioconda
   - defaults
 dependencies:
-  - python=3.10.8
+  - python=3.10
   - pip>=26.2.2
   - pytorch=1.13.1
   - cpuonly
@@ -45,7 +45,7 @@ dependencies:
   - conda-package-handling=2.0.2
   - conda-package-streaming=0.7.0
   - contourpy=1.0.5
-  - cryptography=39.0.1
+  - cryptography
   - cycler=0.11.0
   - dbus=1.13.18
   - debugpy=1.5.1
@@ -62,7 +62,7 @@ dependencies:
   - glib=2.69.1
   - gst-plugins-base=1.14.1
   - gstreamer=1.14.1
-  - icu=58.2
+  - icu
   - idna=3.4
   - intel-openmp=2021.4.0
   - ipykernel=6.19.2
@@ -81,7 +81,7 @@ dependencies:
   - jupyterlab_pygments=0.1.2
   - jupyterlab_server=2.19.0
   - kiwisolver=1.4.4
-  - krb5=1.19.4
+  - krb5
   - lcms2=2.12
   - ld_impl_linux-64=2.38
   - lerc=3.0
@@ -91,24 +91,24 @@ dependencies:
   - libclang=10.0.1
   - libdeflate=1.17
   - libedit=3.1.20221030
-  - libevent=2.1.12
-  - libffi=3.4.2
-  - libgcc-ng=12.2.0
+  - libevent
+  - libffi
+  - libgcc-ng
   - libgfortran-ng=11.2.0
   - libgfortran5=11.2.0
   - libiconv=1.17
   - libllvm10=10.0.1
   - libpng=1.6.39
-  - libpq=12.9
+  - libpq
   - libsodium=1.0.18
-  - libstdcxx-ng=11.2.0
+  - libstdcxx-ng
   - libtiff=4.5.0
-  - libuuid=1.41.5
+  - libuuid
   - libwebp=1.2.4
   - libwebp-base=1.2.4
   - libxcb=1.15
   - libxkbcommon=1.0.1
-  - libxml2=2.9.14
+  - libxml2
   - libxslt=1.1.35
   - libzlib=1.2.13
   - llvm-openmp=15.0.7
@@ -133,13 +133,13 @@ dependencies:
   - networkx=2.8.4
   - notebook=6.5.2
   - notebook-shim=0.2.2
-  - nspr=4.33
+  - nspr
   - nss=3.74
   - numexpr=2.8.4
   - numpy=1.23.5
   - numpy-base=1.23.5
   - openbabel=3.1.1
-  - openssl=1.1.1t
+  - openssl>=3
   - packaging=22.0
   - pandas=1.5.3
   - pandocfilters=1.5.0
@@ -163,7 +163,7 @@ dependencies:
   - pycparser=2.21
   - pyg=2.2.0
   - pygments=2.11.2
-  - pyopenssl=23.0.0
+  - pyopenssl
   - pyparsing=3.0.9
   - pyqt=5.15.7
   - pyrsistent=0.18.0
@@ -173,11 +173,11 @@ dependencies:
   - python_abi=3.10
   - pytz=2022.7
   - pyzmq=23.2.0
-  - qt-main=5.15.2
-  - qt-webengine=5.15.9
+  - qt-main
+  - qt-webengine
   - qtwebkit=5.212
   - readline=8.2
-  - requests=2.28.1
+  - requests
   - ruamel.yaml=0.17.21
   - ruamel.yaml.clib=0.2.6
   - scikit-learn=1.2.1
@@ -189,7 +189,7 @@ dependencies:
   - six=1.16.0
   - sniffio=1.2.0
   - soupsieve=2.3.2.post1
-  - sqlite=3.40.1
+  - sqlite
   - stack_data=0.2.0
   - terminado=0.17.1
   - threadpoolctl=2.2.0
@@ -204,7 +204,7 @@ dependencies:
   - typing-extensions=4.4.0
   - typing_extensions=4.4.0
   - tzdata=2022g
-  - urllib3=1.26.14
+  - urllib3
   - wcwidth=0.2.5
   - webencodings=0.5.1
   - websocket-client=0.58.0
