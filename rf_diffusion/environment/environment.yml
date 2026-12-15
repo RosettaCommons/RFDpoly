@@ -208,7 +208,7 @@ dependencies:
   - pycparser=2.21
   - pyg=2.2.0
   - pygments=2.11.2
-  - pyopenssl>=24
+  - pyopenssl
   - pyparsing=3.0.9
   - pyqt=5.15.7
   - pyrosetta=2023.09+release.4388618
